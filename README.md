@@ -1,2 +1,18 @@
-# Rock-Paper-Scissors-Game
-An interactive Rock Paper Scissors game built with HTML, CSS, and JavaScript featuring user vs computer gameplay, dynamic results, and a responsive design.
+# Rock Paper Scissors Game
+
+A simple game built using HTML, CSS, and JavaScript.
+
+## Features
+- User vs Computer
+- Score tracking
+- Interactive UI
+
+## How to Play
+- Choose rock, paper, or scissors
+- Computer will choose randomly
+- Winner will be displayed
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
